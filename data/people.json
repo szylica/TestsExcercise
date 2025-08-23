@@ -1,0 +1,16 @@
+{
+  "people": [
+    {
+      "id": 1,
+      "name": "ADAM",
+      "surname": "NOWAK",
+      "age": 24
+    },
+    {
+      "id": 2,
+      "name": "EWA",
+      "surname": "KOWAL",
+      "age": 54
+    }
+  ]
+}
